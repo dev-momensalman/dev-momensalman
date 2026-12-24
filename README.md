@@ -10,6 +10,7 @@
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=com.islamicaudiohub.islamic_audio_hub" target="_blank"><img src="https://img.shields.io/badge/Google_Play-Khaleek_Momen-3596EB?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=0B1020" alt="Google Play - Khaleek Momen" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.rccontroller.rc_controller" target="_blank"><img src="https://img.shields.io/badge/Google_Play-Arduino_RC_Car-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=0B1020" alt="Google Play - Arduino Bluetooth Car (RC)" /></a>
   <a href="https://www.momen.info/?utm_source=github&utm_medium=profile" target="_blank"><img src="https://img.shields.io/badge/Portfolio-momen.info-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B1020" alt="Portfolio - momen.info" /></a>
   <a href="https://www.linkedin.com/in/momensalman/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1020" alt="LinkedIn Profile" /></a>
   <a href="mailto:hello@momen.info"><img src="https://img.shields.io/badge/Email-hello%40momen.info-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1020" alt="Email hello@momen.info" /></a>
@@ -33,9 +34,9 @@
 
 I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / MCIT** Cross-Platform Mobile App Development graduate (**Jul 2026**) with **2+ years** of hands-on experience shipping mobile apps (**Flutter & Dart**) and modern web frontends (**React & TypeScript**).
 
-- 📱 **Production Mobile Delivery:** Published **[Khaleek Momen (`v1.1.4+17`)](https://play.google.com/store/apps/details?id=com.islamicaudiohub.islamic_audio_hub)** on Google Play (100+ active users) and Microsoft Store (`MSIX`), backed by **131 automated tests**.
+- 📱 **Production Mobile Delivery:** Published **2 live Android apps** on Google Play — **[Khaleek Momen (`v1.1.4+17`)](https://play.google.com/store/apps/details?id=com.islamicaudiohub.islamic_audio_hub)** (100+ active users, Microsoft Store `MSIX`, 131 tests) and **[Arduino Bluetooth Car (RC) (`v1.0.2+4`)](https://play.google.com/store/apps/details?id=com.rccontroller.rc_controller)** (Bluetooth Classic IoT controller).
 - 🛡️ **Hardened Web Engineering:** Built **[momen.info](https://www.momen.info/?utm_source=github&utm_medium=profile)** with React 19, TypeScript, Vite, Tailwind CSS, PWA, and Cloudflare — achieving **MDN Observatory A+ (125)**, **SecurityHeaders A+**, **TLS 1.3 / HTTP/3**, **Lighthouse 99/100/100/100**, and zero `tsc`/ESLint errors.
-- 🚗 **Hardware & Diagnostics:** Architected **[OBD Vision](https://github.com/dev-momensalman/OBD)** (`110` tests, Clean Architecture, ESP32 BLE GATT, Supabase, Vercel AI) and **[IOT Controller](https://github.com/dev-momensalman/IOT_Controller)** (Bluetooth Classic robotics).
+- 🚗 **Hardware & Diagnostics:** Architected **[OBD Vision](https://github.com/dev-momensalman/OBD)** (`110` tests, Clean Architecture, ESP32 BLE GATT, Supabase, Vercel AI) and **[IOT Controller](https://github.com/dev-momensalman/IOT_Controller)** (live on Google Play).
 
 ---
 
@@ -122,7 +123,7 @@ I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / 
 | Project | Summary | Stack | Access |
 | :--- | :--- | :--- | :---: |
 | **🏪 Smart POS** | Real-time POS syncing a Flutter Web dashboard & mobile scanner via Node.js/Express REST + WebSocket (`ws`). | Node.js, Express, `ws`, Flutter Web | 🔒 Private |
-| **🏎️ IOT Controller** | Low-latency Bluetooth Classic robotics controller with D-Pad, 4-speed gears, and terminal mode. | Flutter, Provider, Bluetooth Classic | [Code](https://github.com/dev-momensalman/IOT_Controller) |
+| **🏎️ Arduino Bluetooth Car (RC)** | Published Bluetooth Classic robotics controller with D-Pad, 4-speed PWM gears, E-STOP, live terminal & Arduino C++ code. | Flutter, Provider, BT Classic, AdMob | [Play](https://play.google.com/store/apps/details?id=com.rccontroller.rc_controller) · [Code](https://github.com/dev-momensalman/IOT_Controller) |
 | **🌤️ Weather App** | Bilingual real-time weather app with Clean Architecture, BLoC/Cubit, and `--dart-define` API config. | Flutter, BLoC/Cubit, REST API | [Code](https://github.com/dev-momensalman/Weather_App) |
 | **📝 CloudNote (`ToDo_List`)** | Offline-first Flutter notes app with BLoC state management, SQLite (`sqflite`), and session auth gate. | Flutter, BLoC, SQLite (`sqflite`) | [Code](https://github.com/dev-momensalman/ToDo_List) |
 | **🎬 CineVault (`Move-App`)** | Responsive dark-themed Flutter TV shows catalog with `LayoutBuilder` grids and metadata views. | Flutter, Dart, Material Design | [Code](https://github.com/dev-momensalman/Move-App) |
@@ -161,4 +162,4 @@ I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / 
 
 </div>
 
-<!-- Owner: @dev-momensalman | Last reviewed: 2026-12-18 | Review triggers: new Google Play release, graduation (2027), major project launch, new role or certification, security re-audit. -->
+<!-- Owner: @dev-momensalman | Last reviewed: 2026-12-24 | Review triggers: new Google Play release, graduation (2027), major project launch, new role or certification, security re-audit. -->

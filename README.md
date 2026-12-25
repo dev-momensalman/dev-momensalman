@@ -11,6 +11,7 @@
 <p>
   <a href="https://play.google.com/store/apps/details?id=com.islamicaudiohub.islamic_audio_hub" target="_blank"><img src="https://img.shields.io/badge/Google_Play-Khaleek_Momen-3596EB?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=0B1020" alt="Google Play - Khaleek Momen" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.rccontroller.rc_controller" target="_blank"><img src="https://img.shields.io/badge/Google_Play-Arduino_RC_Car-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=0B1020" alt="Google Play - Arduino Bluetooth Car (RC)" /></a>
+  <a href="https://play.google.com/apps/testing/com.momensalman.slideremote" target="_blank"><img src="https://img.shields.io/badge/Google_Play-Presenter_(Closed_Test)-6366F1?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=0B1020" alt="Google Play - Presenter (Closed Testing)" /></a>
   <a href="https://www.momen.info/?utm_source=github&utm_medium=profile" target="_blank"><img src="https://img.shields.io/badge/Portfolio-momen.info-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B1020" alt="Portfolio - momen.info" /></a>
   <a href="https://www.linkedin.com/in/momensalman/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1020" alt="LinkedIn Profile" /></a>
   <a href="mailto:hello@momen.info"><img src="https://img.shields.io/badge/Email-hello%40momen.info-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1020" alt="Email hello@momen.info" /></a>
@@ -34,7 +35,7 @@
 
 I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / MCIT** Cross-Platform Mobile App Development graduate (**Jul 2026**) with **2+ years** of hands-on experience shipping mobile apps (**Flutter & Dart**) and modern web frontends (**React & TypeScript**).
 
-- 📱 **Production Mobile Delivery:** Published **2 live Android apps** on Google Play — **[Khaleek Momen (`v1.1.4+17`)](https://play.google.com/store/apps/details?id=com.islamicaudiohub.islamic_audio_hub)** (100+ active users, Microsoft Store `MSIX`, 131 tests) and **[Arduino Bluetooth Car (RC) (`v1.0.2+4`)](https://play.google.com/store/apps/details?id=com.rccontroller.rc_controller)** (Bluetooth Classic IoT controller).
+- 📱 **Production Mobile Delivery:** Shipped **2 live Android apps** on Google Play — **[Khaleek Momen (`v1.1.4+17`)](https://play.google.com/store/apps/details?id=com.islamicaudiohub.islamic_audio_hub)** (100+ active users, Microsoft Store `MSIX`, 131 tests) and **[Arduino Bluetooth Car (RC) (`v1.0.0+8`)](https://play.google.com/store/apps/details?id=com.rccontroller.rc_controller)** (Bluetooth Classic IoT controller with 3D Onboarding, Firebase & AdMob) — plus **[Presenter — برزنتر (`v1.0.0+1`)](https://play.google.com/apps/testing/com.momensalman.slideremote)** in Google Play Closed Testing (native Bluetooth HID remote).
 - 🛡️ **Hardened Web Engineering:** Built **[momen.info](https://www.momen.info/?utm_source=github&utm_medium=profile)** with React 19, TypeScript, Vite, Tailwind CSS, PWA, and Cloudflare — achieving **MDN Observatory A+ (125)**, **SecurityHeaders A+**, **TLS 1.3 / HTTP/3**, **Lighthouse 99/100/100/100**, and zero `tsc`/ESLint errors.
 - 🚗 **Hardware & Diagnostics:** Architected **[OBD Vision](https://github.com/dev-momensalman/OBD)** (`110` tests, Clean Architecture, ESP32 BLE GATT, Supabase, Vercel AI) and **[IOT Controller](https://github.com/dev-momensalman/IOT_Controller)** (live on Google Play).
 
@@ -70,12 +71,12 @@ I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / 
 
 | Category | Verified Technologies & Tools |
 | :--- | :--- |
-| **Mobile Development** | Flutter 3.x, Dart (OOP, Null Safety), Android SDK, Kotlin (`AlarmManager`), Windows Desktop (MSIX) |
+| **Mobile Development** | Flutter 3.x, Dart (OOP, Null Safety), Android SDK, Kotlin (`AlarmManager`, `BluetoothHidDevice`, `ForegroundService`), Localization (`l10n`), AdMob & UMP Consent, Windows Desktop (MSIX) |
 | **Web Frontend** | React (18/19), TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vite, React Router, Framer Motion, PWA |
 | **Architecture & State** | Clean Architecture, Feature-First, Repository Pattern, `get_it`, BLoC / Cubit, Provider, React Hooks, Context API |
-| **APIs, Real-Time & Cloud** | REST APIs (`Fetch`, `Dio`, HTTP/JSON), WebSocket (`ws`), Node.js, Express, Firebase (Auth, Firestore, FCM, Storage, Analytics), Supabase, Google Gemini AI (`@google/genai`), EmailJS |
+| **APIs, Real-Time & Cloud** | REST APIs (`Fetch`, `Dio`, HTTP/JSON), WebSocket (`ws`), Node.js, Express, Firebase (Auth, Firestore, FCM, Storage, Analytics, Crashlytics), Supabase, Google Gemini AI (`@google/genai`), EmailJS |
 | **Security, Performance & SEO** | Cloudflare (Proxy, Turnstile), CSP, HSTS Preload, COOP/CORP, `security.txt` (RFC 9116), Self-Hosted `@fontsource`, Schema.org JSON-LD, `llms.txt` |
-| **Storage, Data & IoT** | Hive NoSQL, SQLite (`sqflite`), SharedPreferences, Power BI, SQL, BLE GATT, Bluetooth Classic |
+| **Storage, Data & IoT** | Hive NoSQL, SQLite (`sqflite`), SharedPreferences, Power BI, SQL, BLE GATT, Bluetooth Classic, Bluetooth HID |
 | **Testing & DevOps** | **241** Automated Flutter Tests, ESLint, TypeScript Static Analysis (`tsc`), Git, GitHub Actions CI/CD, Vercel, Google Play Deployment |
 
 ---
@@ -89,6 +90,15 @@ I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / 
 - **Engineering Highlights:** Geolocation prayer times (`package:adhan`), native Kotlin `AlarmManager` 30-day exact Adhan scheduler, background Quran audio (`just_audio` + `audio_service`), live Islamic radio, interactive Azkar, Qibla compass, offline-first Hive NoSQL caching, Arabic RTL / English LTR localization, and **131 automated tests**.
 - **Stack:** `Flutter` · `Dart` · `Provider` · `Hive` · `Kotlin` · `just_audio` · `PWA`
 - **Links:** [Google Play Store](https://play.google.com/store/apps/details?id=com.islamicaudiohub.islamic_audio_hub) · 🔒 *Private Repository*
+
+---
+
+### 🎛️ Presenter (برزنتر) — Native Bluetooth HID Slide & PC Remote (`v1.0.0+1`)
+> **Currently in Google Play Closed Testing — zero PC software or Wi-Fi required.**
+
+- **Engineering Highlights:** Native Kotlin `BluetoothHidDevice` + `ForegroundService` engine bridged to Flutter — turns an Android phone into a wireless presentation clicker, circular stage timer (100% ad-free live tab), touchpad mouse, phone keyboard, and media/volume remote. Includes bilingual Arabic RTL / English localization (`l10n`), a 4-step guided onboarding flow, and Google AdMob + UMP consent.
+- **Stack:** `Flutter` · `Dart` · `Kotlin` · `Bluetooth HID` · `Foreground Service` · `l10n (AR/EN)` · `AdMob`
+- **Links:** [Google Play Closed Testing](https://play.google.com/apps/testing/com.momensalman.slideremote) · [Privacy Policy](https://dev-momensalman.github.io/presenter-privacy/) · 🔒 *Private Repository*
 
 ---
 
@@ -123,7 +133,7 @@ I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / 
 | Project | Summary | Stack | Access |
 | :--- | :--- | :--- | :---: |
 | **🏪 Smart POS** | Real-time POS syncing a Flutter Web dashboard & mobile scanner via Node.js/Express REST + WebSocket (`ws`). | Node.js, Express, `ws`, Flutter Web | 🔒 Private |
-| **🏎️ Arduino Bluetooth Car (RC)** | Published Bluetooth Classic robotics controller with D-Pad, 4-speed PWM gears, E-STOP, live terminal & Arduino C++ code. | Flutter, Provider, BT Classic, AdMob | [Play](https://play.google.com/store/apps/details?id=com.rccontroller.rc_controller) · [Code](https://github.com/dev-momensalman/IOT_Controller) |
+| **🏎️ Arduino Bluetooth Car (RC)** | Published Bluetooth Classic robotics controller (`v1.0.0+8`) with 3D car Onboarding, D-Pad, 4-speed PWM gears, E-STOP, live Serial Terminal, L298N guide, Firebase & AdMob. | Flutter, Provider, BT Classic, Firebase, AdMob | [Play](https://play.google.com/store/apps/details?id=com.rccontroller.rc_controller) · [Code](https://github.com/dev-momensalman/IOT_Controller) |
 | **🌤️ Weather App** | Bilingual real-time weather app with Clean Architecture, BLoC/Cubit, and `--dart-define` API config. | Flutter, BLoC/Cubit, REST API | [Code](https://github.com/dev-momensalman/Weather_App) |
 | **📝 CloudNote (`ToDo_List`)** | Offline-first Flutter notes app with BLoC state management, SQLite (`sqflite`), and session auth gate. | Flutter, BLoC, SQLite (`sqflite`) | [Code](https://github.com/dev-momensalman/ToDo_List) |
 | **🎬 CineVault (`Move-App`)** | Responsive dark-themed Flutter TV shows catalog with `LayoutBuilder` grids and metadata views. | Flutter, Dart, Material Design | [Code](https://github.com/dev-momensalman/Move-App) |
@@ -140,7 +150,7 @@ I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / 
 - **Web Data Analysis (Power BI)** — Microsoft Egypt & MCIT *"Tawar We Ghayar"* *(Oct 2025)*
 - **SCADA Systems and Control Engineering** — Egyptian Electricity Transmission Company (EETC) *(Aug 2025)*
 
-> **Scope & Maintenance:** Public showcase repositories are **MIT-licensed** and maintained on an as-needed basis. Commercial/client codebases (`Khaleek Momen`, `SalmanFit`, `El Saleh Export`, `Smart POS`) remain private, and `OBD Vision` is an open-source working prototype for technical evaluation.
+> **Scope & Maintenance:** Public showcase repositories are **MIT-licensed** and maintained on an as-needed basis. Commercial/client codebases (`Khaleek Momen`, `Presenter`, `SalmanFit`, `El Saleh Export`, `Smart POS`) remain private, and `OBD Vision` is an open-source working prototype for technical evaluation.
 
 ---
 
@@ -162,4 +172,4 @@ I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / 
 
 </div>
 
-<!-- Owner: @dev-momensalman | Last reviewed: 2026-12-24 | Review triggers: new Google Play release, graduation (2027), major project launch, new role or certification, security re-audit. -->
+<!-- Owner: @dev-momensalman | Last reviewed: 2026-12-25 | Review triggers: new Google Play release, graduation (2027), major project launch, new role or certification, security re-audit. -->

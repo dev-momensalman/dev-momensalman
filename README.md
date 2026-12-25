@@ -37,7 +37,7 @@ I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / 
 
 - 📱 **Production Mobile Delivery:** Shipped **2 live Android apps** on Google Play — **[Khaleek Momen (`v1.1.4+17`)](https://play.google.com/store/apps/details?id=com.islamicaudiohub.islamic_audio_hub)** (100+ active users, Microsoft Store `MSIX`, 131 tests) and **[Arduino Bluetooth Car (RC) (`v1.0.0+8`)](https://play.google.com/store/apps/details?id=com.rccontroller.rc_controller)** (Bluetooth Classic IoT controller with 3D Onboarding, Firebase & AdMob) — plus **[Presenter — برزنتر (`v1.0.0+1`)](https://play.google.com/apps/testing/com.momensalman.slideremote)** in Google Play Closed Testing (native Bluetooth HID remote).
 - 🛡️ **Hardened Web Engineering:** Built **[momen.info](https://www.momen.info/?utm_source=github&utm_medium=profile)** with React 19, TypeScript, Vite, Tailwind CSS, PWA, and Cloudflare — achieving **MDN Observatory A+ (125)**, **SecurityHeaders A+**, **TLS 1.3 / HTTP/3**, **Lighthouse 99/100/100/100**, and zero `tsc`/ESLint errors.
-- 🚗 **Hardware & Diagnostics:** Architected **[OBD Vision](https://github.com/dev-momensalman/OBD)** (`110` tests, Clean Architecture, ESP32 BLE GATT, Supabase, Vercel AI) and **[IOT Controller](https://github.com/dev-momensalman/IOT_Controller)** (live on Google Play).
+- 🚗 **Hardware & Diagnostics:** Architected **OBD Vision** (`110` tests, Clean Architecture, ESP32 BLE GATT, Supabase, Vercel AI) and **[IOT Controller](https://github.com/dev-momensalman/IOT_Controller)** (live on Google Play).
 
 ---
 
@@ -113,11 +113,9 @@ I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / 
 ---
 
 ### 🚗 OBD Vision — Intelligent Vehicle Diagnostics *(Working Prototype)*
-> **Start here if you want to read Flutter Clean Architecture and automated tests.**
-
-- **Engineering Highlights:** 10-module Feature-First Clean Architecture Flutter app with dual-mode `IObdRepository` (live ESP32 BLE GATT custom JSON protocol & `MockObdDataSource`), Supabase (`Auth`, `PostgREST`, `Storage`), Vercel AI Engine REST APIs, deterministic offline `RuleEngine`, **110 automated tests** enforced by GitHub Actions CI, and downloadable `v1.0.0` demo APK.
+- **Engineering Highlights:** 10-module Feature-First Clean Architecture Flutter app with dual-mode `IObdRepository` (live ESP32 BLE GATT custom JSON protocol & `MockObdDataSource`), Supabase (`Auth`, `PostgREST`, `Storage`), Vercel AI Engine REST APIs, deterministic offline `RuleEngine`, and **110 automated tests** enforced by GitHub Actions CI.
 - **Stack:** `Flutter` · `Dart` · `BLoC / Cubit` · `Clean Architecture` · `BLE GATT` · `Supabase` · `GitHub Actions`
-- **Links:** [Source Code & APK](https://github.com/dev-momensalman/OBD)
+- **Links:** 🔒 *Private Repository*
 
 ---
 
@@ -150,7 +148,7 @@ I am a Computer Engineering undergraduate (**BHI, Class of 2027**) and **DEPI / 
 - **Web Data Analysis (Power BI)** — Microsoft Egypt & MCIT *"Tawar We Ghayar"* *(Oct 2025)*
 - **SCADA Systems and Control Engineering** — Egyptian Electricity Transmission Company (EETC) *(Aug 2025)*
 
-> **Scope & Maintenance:** Public showcase repositories are **MIT-licensed** and maintained on an as-needed basis. Commercial/client codebases (`Khaleek Momen`, `Presenter`, `SalmanFit`, `El Saleh Export`, `Smart POS`) remain private, and `OBD Vision` is an open-source working prototype for technical evaluation.
+> **Scope & Maintenance:** Public showcase repositories are **MIT-licensed** and maintained on an as-needed basis. Commercial, production, and proprietary codebases (`Khaleek Momen`, `Presenter`, `OBD Vision`, `SalmanFit`, `El Saleh Export`, `Smart POS`) remain private.
 
 ---
 
